@@ -1,0 +1,1 @@
+CREATE USER [zakariathenalystADF] FROM EXTERNAL PROVIDER;
